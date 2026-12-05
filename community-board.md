@@ -6,6 +6,7 @@ Add your takeaway below! This is the "challenge path" from the GitHub 101 articl
 
 <!-- Add your takeaway below this line -->
 
+**markas003**: I'm going to use GitHub for my thesis work. Commits replace files like `thesis_v3_final_FINAL.docx`, branches let me try a new chapter structure without risking the draft that works, and pull requests let my supervisor comment on specific lines. Git is built to be recoverable, so I can experiment without fear of losing anything.
 
 ## ivanlac's Takeaway
 
